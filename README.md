@@ -1,4 +1,4 @@
-# [Analysis of Crimes Against Women in India 2020 - 2022]
+# Analysis of Crimes Against Women in India 2020 - 2022
 
 ## 🎯 Business Problem
 The dashboard is designed for policymakers, law enforcement agencies, and social researchers to analyse state-wise crime patterns and identify the most affected regions and prevalent crime categories. It supports data-driven decisions on resource allocation, preventive measures, and prioritising regions that require greater intervention.
